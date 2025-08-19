@@ -36,10 +36,6 @@ struct Desafio5: View {
 		 .clipShape(RoundedRectangle(cornerRadius: 15))
 		 .padding()
 		 
-		 
-		 
-		 
-		 
     }
 }
 
